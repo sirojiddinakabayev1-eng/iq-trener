@@ -5,7 +5,7 @@ tga?.ready(); tga?.expand(); tga?.setHeaderColor?.("#08090b"); tga?.setBackgroun
 const I = {
 uz:{home:"Test",train:"Trener",rate:"Reyting",tour:"Turnir",prof:"Profil",admin:"Admin",
 title:"Aql darajangizni aniqlang",sub:"30 savol · osondan murakkabga · 30 daqiqa",start:"IQ testni boshlash",
-free:"Bepul: kuniga 1 ta test. Premium: cheksiz.",note:"Ball mashq uchun taxminiy baho, tibbiy xulosa emas.",
+free:"Hammasi bepul, cheklovsiz.",note:"Ball mashq uchun taxminiy baho, tibbiy xulosa emas.",
 ready:"Natijangiz tayyor!",high:"IQ darajangiz yuqori!",unlockHint:"Ko'rish uchun Stars ulang va reytingda ko'tariling",
 unlock:"Natijani ochish",bonusPay:"Bonus Stars bilan",yours:"IQ darajangiz",premium:"Premium",days:"kun",
 perks:"Cheksiz test va IQ natijasi Stars to'lamasdan",until:"Premium muddati",
@@ -13,7 +13,7 @@ trainSub:"Bepul mashqlar. To'g'ri javob: +3 XP",logic:"Mantiq",numbers:"Raqamlar
 right:"To'g'ri! +3 XP",wrong:"Noto'g'ri",done:"Mashq tugadi!",back:"Ortga",lvl:"Lvl",streak:"Kunlik seriya",
 best:"Eng yaxshi 30 natija",empty:"Hozircha bo'sh",search:"Ism, @username yoki ID",compare:"Solishtirish",you:"Siz",tests:"Testlar",
 name:"Profil ismi",country:"Davlat",lang:"Til",save:"Saqlash",saved:"Saqlandi",invite:"Do'stlarni taklif qilish",
-inviteSub:"Har 10 ta yangi do'st = 1 bonus Star",invited:"Takliflar",bonus:"Bonus Stars",
+inviteSub:"Do'stlaringizni chaqiring va bellashing",invited:"Takliflar",bonus:"Bonus Stars",
 prize:"Sovrin",entry:"Qatnashish",gratis:"bepul",join:"Qatnashish",play:"Boshlash / davom etish",played:"Natijam",ended:"Tugagan",points:"ball",
 ttitle:"Turnir nomi",hours:"Davomiyligi (soat)",price:"Qatnashish narxi (Stars, 0 = bepul)",create:"Turnir ochish",finish:"Yakunlash",cancel:"Bekor qilish",sure:"Aniqmi?",
 stats:{users:"Foydalanuvchi",new_today:"Bugun yangi",premium:"Premium",tests:"IQ test",trainings:"Mashq",invited:"Taklif bilan",sales:"Sotuv",stars:"Stars",tournaments:"Turnir"},
@@ -21,7 +21,7 @@ err:{daily_limit:"Bugungi bepul test ishlatildi. Ertaga qayting yoki Premium oli
 mot:["Zo'r boshlanish! Davom eting 💪","Miyangiz qizib oldi 🔥","Yarmi ortda! Siz uddalaysiz 🚀","Qiyin qismiga keldingiz — diqqat! 🧠","Oxirgi 5 ta. Bor kuchingiz bilan! 🏁"]},
 ru:{home:"Тест",train:"Тренер",rate:"Рейтинг",tour:"Турнир",prof:"Профиль",admin:"Админ",
 title:"Узнайте уровень интеллекта",sub:"30 вопросов · от простых к сложным · 30 минут",start:"Начать IQ-тест",
-free:"Бесплатно: 1 тест в день. Premium: без лимита.",note:"Балл — приблизительная оценка, не медицинское заключение.",
+free:"Всё бесплатно и без лимитов.",note:"Балл — приблизительная оценка, не медицинское заключение.",
 ready:"Ваш результат готов!",high:"У вас высокий уровень IQ!",unlockHint:"Откройте за Stars и поднимайтесь в рейтинге",
 unlock:"Открыть результат",bonusPay:"Бонусными Stars",yours:"Ваш IQ",premium:"Premium",days:"дней",
 perks:"Тесты без лимита и IQ без оплаты Stars",until:"Premium до",
@@ -29,7 +29,7 @@ trainSub:"Бесплатные упражнения. Верный ответ: +3
 right:"Верно! +3 XP",wrong:"Неверно",done:"Тренировка окончена!",back:"Назад",lvl:"Ур.",streak:"Серия дней",
 best:"Топ-30 результатов",empty:"Пока пусто",search:"Имя, @username или ID",compare:"Сравнение",you:"Вы",tests:"Тесты",
 name:"Имя профиля",country:"Страна",lang:"Язык",save:"Сохранить",saved:"Сохранено",invite:"Пригласить друзей",
-inviteSub:"Каждые 10 новых друзей = 1 бонусный Star",invited:"Приглашено",bonus:"Бонусные Stars",
+inviteSub:"Пригласите друзей и соревнуйтесь",invited:"Приглашено",bonus:"Бонусные Stars",
 prize:"Приз",entry:"Участие",gratis:"бесплатно",join:"Участвовать",play:"Начать / продолжить",played:"Мой результат",ended:"Завершён",points:"баллов",
 ttitle:"Название турнира",hours:"Длительность (часы)",price:"Цена участия (Stars, 0 = бесплатно)",create:"Открыть турнир",finish:"Завершить",cancel:"Отменить",sure:"Точно?",
 stats:{users:"Пользователи",new_today:"Новые сегодня",premium:"Premium",tests:"IQ-тесты",trainings:"Тренировки",invited:"По приглашению",sales:"Продажи",stars:"Stars",tournaments:"Турниры"},
@@ -37,7 +37,7 @@ err:{daily_limit:"Бесплатный тест на сегодня исполь
 mot:["Отличный старт! Дальше 💪","Мозг разогрелся 🔥","Половина позади! Вы справитесь 🚀","Начинается сложное — внимание! 🧠","Последние 5. Все силы! 🏁"]},
 en:{home:"Test",train:"Trainer",rate:"Ranking",tour:"Tournament",prof:"Profile",admin:"Admin",
 title:"Discover your IQ level",sub:"30 questions · easy to hard · 30 minutes",start:"Start IQ test",
-free:"Free: 1 test a day. Premium: unlimited.",note:"The score is a practice estimate, not a medical assessment.",
+free:"Everything is free, no limits.",note:"The score is a practice estimate, not a medical assessment.",
 ready:"Your result is ready!",high:"Your IQ level is high!",unlockHint:"Unlock it with Stars and climb the ranking",
 unlock:"Unlock result",bonusPay:"Use bonus Stars",yours:"Your IQ",premium:"Premium",days:"days",
 perks:"Unlimited tests and IQ results without paying Stars",until:"Premium until",
@@ -45,7 +45,7 @@ trainSub:"Free exercises. Correct answer: +3 XP",logic:"Logic",numbers:"Numbers"
 right:"Correct! +3 XP",wrong:"Wrong",done:"Training complete!",back:"Back",lvl:"Lvl",streak:"Day streak",
 best:"Top 30 results",empty:"Nothing yet",search:"Name, @username or ID",compare:"Comparison",you:"You",tests:"Tests",
 name:"Profile name",country:"Country",lang:"Language",save:"Save",saved:"Saved",invite:"Invite friends",
-inviteSub:"Every 10 new friends = 1 bonus Star",invited:"Invites",bonus:"Bonus Stars",
+inviteSub:"Invite friends and compete",invited:"Invites",bonus:"Bonus Stars",
 prize:"Prize",entry:"Entry",gratis:"free",join:"Join",play:"Start / continue",played:"My result",ended:"Ended",points:"points",
 ttitle:"Tournament title",hours:"Duration (hours)",price:"Entry price (Stars, 0 = free)",create:"Create tournament",finish:"Finish",cancel:"Cancel",sure:"Are you sure?",
 stats:{users:"Users",new_today:"New today",premium:"Premium",tests:"IQ tests",trainings:"Trainings",invited:"Invited",sales:"Sales",stars:"Stars",tournaments:"Tournaments"},
@@ -115,9 +115,7 @@ function resultCard(res) {
     ${M.bonus >= M.prices.iq ? `<button data-a="bonus" data-v="r:${res.testId}">${T.bonusPay}</button>` : ""}</div>`;
 }
 
-const premiumCard = () => `<div class="card"><h2>💎 ${T.premium}</h2><p class="mute">${T.perks}</p>
-  ${M.premium ? `<p>${T.until}: ${new Date(M.premiumUntil).toLocaleDateString()}</p>` : ""}
-  ${Object.entries(M.prices.premium).map(([d, p]) => `<button data-a="buy" data-v="p:${d}">${d} ${T.days} · ${p} ⭐</button>${M.bonus >= p ? `<button data-a="bonus" data-v="p:${d}">${T.bonusPay}</button>` : ""}`).join("")}</div>`;
+const premiumCard = () => "";
 
 const pages = {
   home() {
@@ -157,14 +155,14 @@ const pages = {
       <label>${T.country}<select id="country">${COUNTRIES.map((c) => `<option value="${c}" ${c === M.country ? "selected" : ""}>${flag(c)} ${names.of(c)}</option>`).join("")}</select></label>
       <label>${T.lang}<select id="lang">${[["uz", "O'zbek"], ["ru", "Русский"], ["en", "English"]].map(([k, v]) => `<option value="${k}" ${k === M.lang ? "selected" : ""}>${v}</option>`).join("")}</select></label>
       <button class="primary" data-a="save">${T.save}</button></div>
-      <div class="card"><h2>🎁 ${T.invite}</h2><p class="mute">${T.inviteSub}</p><p>${T.invited}: ${M.invites} · ${T.bonus}: ${M.bonus} ⭐</p>
+      <div class="card"><h2>🎁 ${T.invite}</h2><p class="mute">${T.inviteSub}</p><p>${T.invited}: ${M.invites}</p>
       <button data-a="share">${T.invite}</button></div>${premiumCard()}`);
   },
   async admin() {
     const s = await call("stats"); if (!s || tab !== "admin") return;
-    show(`<div class="card"><div class="grid">${Object.entries(T.stats).map(([k, l]) => `<div class="stat"><b>${s[k]}</b>${l}</div>`).join("")}</div></div>
+    show(`<div class="card"><div class="grid">${Object.entries(T.stats).filter(([k]) => !["premium","sales","stars"].includes(k)).map(([k, l]) => `<div class="stat"><b>${s[k]}</b>${l}</div>`).join("")}</div></div>
       <div class="card"><h2>${T.create}</h2><input id="t" placeholder="${T.ttitle}" maxlength="80"><input id="pz" placeholder="${T.prize}" maxlength="200">
-      <input id="h" type="number" placeholder="${T.hours}" min="1" max="720"><input id="pr" type="number" placeholder="${T.price}" min="0">
+      <input id="h" type="number" placeholder="${T.hours}" min="1" max="720">
       <button class="primary" data-a="tourCreate">${T.create}</button></div>`);
   },
 };
@@ -255,7 +253,7 @@ const actions = {
       <button data-a="tab" data-v="${tab}">${T.back}</button>`);
   },
   async tourCreate() {
-    const r = await call("tourCreate", { title: $("#t").value, prize: $("#pz").value, hours: Number($("#h").value), price: Number($("#pr").value) });
+    const r = await call("tourCreate", { title: $("#t").value, prize: $("#pz").value, hours: Number($("#h").value), price: 0 });
     if (r) { go("tour"); toast("✅", 1200, true); }
   },
   async tourFinish(v) { if (confirm(T.sure) && await call("tourFinish", { id: +v })) pages.tour(); },
